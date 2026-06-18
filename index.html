@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grade Report Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Grade Report Generator</h1>
+
+        <input type="text" id="studentName" placeholder="Enter Student Name">
+
+        <input type="number" id="sub1" placeholder="Math Marks">
+        <input type="number" id="sub2" placeholder="Science Marks">
+        <input type="number" id="sub3" placeholder="English Marks">
+        <input type="number" id="sub4" placeholder="Computer Marks">
+        <input type="number" id="sub5" placeholder="Social Studies Marks">
+
+        <button onclick="generateReport()">
+            Generate Report
+        </button>
+
+        <div id="result"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
